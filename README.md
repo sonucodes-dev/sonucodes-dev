@@ -63,7 +63,7 @@ Revenue, delivery and customer analytics from raw data to business dashboards.
 
 ## Always in progress.
 
-![Learning lab — data engineering, SQL and analytics, open source and creative development](assets/learning.svg)
+![Never done learning — data engineering, SQL and analytics, open source and creative development](assets/learning-v2.svg)
 
 ## Let's connect.
 
