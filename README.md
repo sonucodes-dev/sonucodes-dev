@@ -59,14 +59,19 @@ Revenue, delivery and customer analytics from raw data to business dashboards.
 
 ## Building in public.
 
-[![GitHub contribution activity](assets/activity.svg)](https://github.com/sonucodes-dev#contribution-activity)
+[![Build log — public projects, live platforms and GitHub contributions](assets/activity.svg)](https://github.com/sonucodes-dev#contributions)
 
 ## Always in progress.
 
-Advanced data engineering · SQL and analytics · Open source · Creative development
+![Learning lab — data engineering, SQL and analytics, open source and creative development](assets/learning.svg)
 
 ## Let's connect.
 
-[GitHub](https://github.com/sonucodes-dev) · [Explore my repositories](https://github.com/sonucodes-dev?tab=repositories)
+![Let's make something — open to learning, collaboration and opportunities](assets/connect.svg)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohit-g-career/"><img src="assets/linkedin.svg" width="48%" alt="Connect on LinkedIn — Rohit G" /></a>
+  <a href="mailto:rohitgowda455@gmail.com"><img src="assets/email.svg" width="48%" alt="Email Rohit — rohitgowda455@gmail.com" /></a>
+</p>
 
 ![Stay curious. Keep building.](assets/footer.svg)
